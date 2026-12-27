@@ -1,0 +1,566 @@
+{
+  "title": "3.2 Cluster Abdomen - Final Exam (Gynaecology & Surgery)",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": 1,
+      "category": "BGM 1 • Gynaecology W1 • Case 1 (Perimenopausal bleeding)",
+      "q": "A 48-year-old woman has 2 months of light inter-menstrual bleeding, hot flushes and night sweats. Which hormonal pattern characterises the menopausal transition?",
+      "options": [
+        "Rising oestradiol and inhibin with suppressed FSH and LH levels",
+        "Falling FSH and LH with raised progesterone and inhibin levels",
+        "Rising inhibin and LH with unchanged oestradiol and FSH levels",
+        "Falling oestradiol and inhibin with raised FSH and LH levels",
+        "Unchanged oestradiol and FSH with raised prolactin and TSH levels"
+      ],
+      "ans": 3,
+      "exp": "Ovarian follicles run out, so oestradiol and inhibin fall and the loss of negative feedback raises FSH (first) and LH. Vasomotor symptoms arise from oestrogen withdrawal."
+    },
+    {
+      "id": 2,
+      "category": "BGM 1 • Gynaecology W1 • Case 1 (Perimenopausal bleeding)",
+      "q": "Endometrial sampling is planned for this woman's persistent inter-menstrual bleeding. Which statement about the available methods is correct?",
+      "options": [
+        "Blind curettage samples the whole cavity and rarely misses focal polyps or cancer",
+        "Hysteroscopy cannot detect polyps and is less accurate than blind curettage overall",
+        "Hysteroscopy visualises the cavity and targets focal lesions that curettage may miss",
+        "Both methods have identical sensitivity, so the choice never matters clinically at all",
+        "Blind curettage is always preferred because it needs no anaesthesia or equipment"
+      ],
+      "ans": 2,
+      "exp": "Transvaginal ultrasound measures endometrial thickness; histology is obtained by pipelle, or by hysteroscopy-guided biopsy, which is superior to blind D&C because focal lesions can be seen and sampled."
+    },
+    {
+      "id": 3,
+      "category": "BGM 1 • Gynaecology W1 • Case 2 (Uterine fibroids)",
+      "q": "A 32-year-old woman has menorrhagia, Hb 8.3 g/dL, MCV 74 fL, and multiple 3-7 cm uterine wall masses on ultrasound. Which mechanism best explains her heavy bleeding?",
+      "options": [
+        "Thickened endometrium caused by unopposed progesterone secretion from the ovaries",
+        "Defective platelet function from an inherited bleeding disorder such as vWD disease",
+        "Excess prolactin suppressing corpus luteum function and shortening the cycle length",
+        "Enlarged endometrial surface area and impaired myometrial contraction from fibroids",
+        "An androgen-secreting ovarian tumour causing endometrial overgrowth and bleeding"
+      ],
+      "ans": 3,
+      "exp": "Submucosal and intramural fibroids increase the bleeding surface and interfere with myometrial contraction. Chronic blood loss causes the microcytic iron deficiency anaemia."
+    },
+    {
+      "id": 4,
+      "category": "BGM 1 • Gynaecology W1 • Case 2 (Uterine fibroids)",
+      "q": "The same patient has had two second-trimester losses and wants to conceive. Which treatment removes the fibroids while preserving fertility?",
+      "options": [
+        "Total hysterectomy, which removes the fibroids together with the whole uterus",
+        "Myomectomy, which removes the fibroids and conserves the uterus for pregnancy",
+        "Endometrial ablation, which destroys the uterine lining to reduce menstrual loss",
+        "Bilateral oophorectomy, which removes the ovaries to lower oestrogen stimulation",
+        "Long-term tranexamic acid, which shrinks the fibroids to normal uterine size"
+      ],
+      "ans": 1,
+      "exp": "Treatment depends on the size, site and fertility wishes: myomectomy preserves fertility, whereas hysterectomy is definitive for women who have completed their family. Anaemia is corrected with iron."
+    },
+    {
+      "id": 5,
+      "category": "BGM 1 • Gynaecology W1 • Case 3 (AUB & PMS)",
+      "q": "A 38-year-old woman (G5P5) has tiredness, heavy regular periods and Hb 6.3 g/dL. Ferritin is 9 ug/L, iron 7 umol/L and TIBC 80 umol/L. How are these results interpreted?",
+      "options": [
+        "Raised ferritin with low iron and low TIBC, consistent with chronic disease anaemia",
+        "Raised ferritin and iron with normal TIBC, consistent with iron overload disease",
+        "Low ferritin and iron with raised TIBC, consistent with iron deficiency anaemia",
+        "Normal ferritin and iron with low TIBC, consistent with thalassaemia trait only",
+        "Low ferritin and raised iron with low TIBC, consistent with sideroblastic anaemia"
+      ],
+      "ans": 2,
+      "exp": "Iron deficiency: low ferritin, low serum iron, raised TIBC and a hypochromic microcytic film. The cause here is chronic menstrual loss; treatment is iron plus management of the bleeding."
+    },
+    {
+      "id": 6,
+      "category": "BGM 1 • Gynaecology W1 • Case 3 (AUB & PMS)",
+      "q": "She also reports irritability and low mood in the week before menstruation that resolves when bleeding starts. What is the diagnosis and the management?",
+      "options": [
+        "Major depressive disorder, managed with lifestyle measures and lithium therapy alone",
+        "Premenstrual syndrome, managed with lifestyle changes and SSRIs or combined pills",
+        "Perimenopause, managed with lifestyle measures and a levonorgestrel implant alone",
+        "Hypothyroidism, managed with lifestyle measures and a high-dose iron supplement",
+        "Pregnancy, managed with lifestyle measures and a folic acid supplement alone"
+      ],
+      "ans": 1,
+      "exp": "PMS: cyclical emotional and physical symptoms in the luteal phase relieved by menstruation. Treatment: lifestyle, SSRIs (luteal or continuous), combined pills, and CBT."
+    },
+    {
+      "id": 7,
+      "category": "BGM 1 • Gynaecology W1 • Case 4 (Postmenopausal bleeding)",
+      "q": "A 59-year-old overweight diabetic woman, who used HRT 5 years ago, has recurrent postmenopausal bleeding and an irregular intracavitary endometrial mass on ultrasound. What is the most important next step?",
+      "options": [
+        "Repeat cervical smear because the last test was done seven months before now",
+        "Hysteroscopy-guided endometrial biopsy to obtain histology and exclude cancer",
+        "Observation after a course of vaginal oestrogen cream for the atrophic changes",
+        "Serum CA-125 measurement alone as the screening test for endometrial disease",
+        "Pelvic MRI as a replacement for a tissue diagnosis of the uterine mass lesion"
+      ],
+      "ans": 1,
+      "exp": "Postmenopausal bleeding must be assumed to be endometrial cancer until proven otherwise; tissue diagnosis (hysteroscopy plus biopsy) is the key investigation. Atrophy is a common cause, but is a diagnosis of exclusion."
+    },
+    {
+      "id": 8,
+      "category": "BGM 1 • Gynaecology W1 • Case 4 (Postmenopausal bleeding)",
+      "q": "Which set of features in this woman raises her risk of endometrial cancer through prolonged oestrogen exposure unopposed by progesterone?",
+      "options": [
+        "Obesity, nulliparity and a previous course of hormone replacement therapy",
+        "Smoking, high parity and long-term use of the combined contraceptive pill",
+        "Underweight build, repeated breastfeeding and an early natural menopause",
+        "Low blood pressure, multiparity and a lifelong vegetarian dietary pattern",
+        "Regular exercise, early menarche and use of a progesterone-only injection"
+      ],
+      "ans": 0,
+      "exp": "Type I endometrioid cancer follows endometrial hyperplasia driven by unopposed oestrogen. Risk factors: obesity (peripheral aromatisation), diabetes, nulliparity, late menopause, unopposed HRT and tamoxifen. COCP and parity are protective."
+    },
+    {
+      "id": 9,
+      "category": "BGM 1 • Gynaecology W1 • Case 5 (Endometriosis)",
+      "q": "A 29-year-old nulliparous woman has progressive dysmenorrhoea, deep dyspareunia, a fixed retroverted uterus and a tender thickened pouch of Douglas. Which theory explains deposits arising from menstrual blood reflux through the tubes?",
+      "options": [
+        "Meyer's theory of coelomic metaplasia of the peritoneal mesothelial cells lining",
+        "Halban's theory of lymphatic or vascular spread of endometrial tissue cells",
+        "The theory of inherited mutation affecting endometrial cell growth control",
+        "The theory of iatrogenic implantation during previous pelvic surgery alone",
+        "Sampson's theory of retrograde menstruation with endometrial cell implantation"
+      ],
+      "ans": 4,
+      "exp": "Retrograde menstruation (Sampson) is the most accepted theory; others include coelomic metaplasia, lymphatic/haematogenous spread and iatrogenic implantation. Diagnosis is confirmed by laparoscopy."
+    },
+    {
+      "id": 10,
+      "category": "BGM 1 • Gynaecology W1 • Case 5 (Endometriosis)",
+      "q": "Which statement correctly describes the mechanism of GnRH agonist therapy for endometriosis?",
+      "options": [
+        "It stimulates pituitary FSH output, raising oestrogen so that deposits can heal",
+        "It down-regulates pituitary receptors, lowering oestrogen and shrinking deposits",
+        "It blocks prostaglandin synthesis in the uterus, which is the sole cause of pain",
+        "It increases aromatase activity in deposits, converting oestrogen into androgen",
+        "It blocks oestrogen receptors in the ovary, which prevents ovulation completely"
+      ],
+      "ans": 1,
+      "exp": "Continuous GnRH agonist exposure down-regulates the pituitary GnRH receptors, producing a hypo-oestrogenic state (pseudomenopause). Other options: progestogens, combined pills, danazol, aromatase inhibitors; surgery and IVF are used for infertility."
+    },
+    {
+      "id": 11,
+      "category": "BGM 2 • Gynaecology W2 • Case 1 (Bacterial vaginosis)",
+      "q": "A 19-year-old woman at 9 weeks gestation has a non-itchy grey discharge with a strong odour coating the vaginal walls. Which findings confirm the diagnosis?",
+      "options": [
+        "Vaginal pH below 4.5, hyphae on microscopy and a thick cottage-cheese discharge",
+        "Motile flagellated organisms, a strawberry cervix and a frothy yellow-green discharge",
+        "Gram-negative diplococci within neutrophils on a swab taken from the cervix",
+        "Vaginal pH above 4.5, positive whiff test and clue cells seen on microscopy",
+        "Multinucleated giant cells with ballooning degeneration on a cervical scrape sample"
+      ],
+      "ans": 3,
+      "exp": "Amsel criteria: thin grey homogeneous discharge, pH above 4.5, positive whiff (amine) test and clue cells. BV is a loss of lactobacilli with overgrowth of anaerobes (Gardnerella)."
+    },
+    {
+      "id": 12,
+      "category": "BGM 2 • Gynaecology W2 • Case 1 (Bacterial vaginosis)",
+      "q": "What is the appropriate treatment and the pregnancy implication of this condition?",
+      "options": [
+        "Oral metronidazole, since untreated infection raises the risk of preterm labour",
+        "Topical clotrimazole, since untreated infection causes neural tube defects in the fetus",
+        "Oral fluconazole, since untreated infection causes congenital cataracts in the baby",
+        "Intramuscular penicillin, since untreated infection causes deafness in the newborn",
+        "Oral acyclovir, since untreated infection causes skin vesicles in the newborn baby"
+      ],
+      "ans": 0,
+      "exp": "BV in pregnancy is associated with preterm birth, PPROM and chorioamnionitis; metronidazole (or clindamycin) is the treatment. Candida is treated with topical azoles, trichomoniasis with metronidazole."
+    },
+    {
+      "id": 13,
+      "category": "BGM 2 • Gynaecology W2 • Case 2 (Syphilis)",
+      "q": "A pregnant woman has a painless indurated genital ulcer and a positive T. pallidum EIA. Which test is used to assess disease activity and monitor response to treatment?",
+      "options": [
+        "A repeat T. pallidum EIA titre taken every month after the treatment",
+        "A Gram stain of the ulcer base looking for intracellular diplococci",
+        "A quantitative RPR or VDRL titre repeated at intervals after treatment",
+        "A culture of the ulcer exudate on Thayer-Martin selective agar medium",
+        "A Tzanck smear of the ulcer base looking for multinucleated giant cells"
+      ],
+      "ans": 2,
+      "exp": "Treponemal tests (EIA, TPPA) stay positive for life; non-treponemal tests (RPR/VDRL) reflect activity and fall with successful treatment. Dark-field microscopy or PCR of the lesion can confirm primary syphilis."
+    },
+    {
+      "id": 14,
+      "category": "BGM 2 • Gynaecology W2 • Case 2 (Syphilis)",
+      "q": "What is the treatment of choice in pregnancy and the main fetal risk if untreated?",
+      "options": [
+        "Oral doxycycline, since untreated infection mainly harms the mother and not the fetus",
+        "Oral azithromycin, since untreated infection causes only a mild neonatal skin rash",
+        "Intravenous acyclovir, since untreated infection causes neonatal encephalitis at birth",
+        "Benzathine penicillin G, since untreated infection risks stillbirth or congenital disease",
+        "Oral metronidazole, since untreated infection causes premature rupture of the fetal membranes"
+      ],
+      "ans": 3,
+      "exp": "Penicillin is the only recommended treatment in pregnancy and prevents mother-to-child transmission. Routine antenatal screening includes syphilis, HIV, hepatitis B and rubella status."
+    },
+    {
+      "id": 15,
+      "category": "BGM 2 • Gynaecology W2 • Case 3 (Genital herpes)",
+      "q": "A 29-year-old woman has fever, painful clustered vulval ulcers, inguinal lymphadenopathy and urinary retention. Which investigation best confirms the diagnosis?",
+      "options": [
+        "Dark-field microscopy of the ulcer exudate to find motile spirochaetes",
+        "Culture of a cervical swab on chocolate agar in a CO2 atmosphere",
+        "A serum RPR titre to look for non-treponemal antibody activity",
+        "PCR of an ulcer or vesicle swab to detect herpes simplex virus DNA",
+        "A KOH wet mount of the discharge to look for budding yeast cells"
+      ],
+      "ans": 3,
+      "exp": "HSV PCR on lesion swabs is the most sensitive test. Primary genital herpes may cause sacral radiculitis with urinary retention; recurrence arises from reactivation of latent virus in sacral ganglia."
+    },
+    {
+      "id": 16,
+      "category": "BGM 2 • Gynaecology W2 • Case 3 (Genital herpes)",
+      "q": "Which obstetric management is appropriate for a pregnant woman with genital herpes?",
+      "options": [
+        "Offer caesarean section if lesions are active at labour, with late-pregnancy aciclovir",
+        "Offer vaginal delivery regardless of lesions, since neonatal infection never occurs",
+        "Offer elective caesarean for every woman with any past genital herpes episode",
+        "Give penicillin in labour, since it prevents herpes transmission to the newborn at delivery",
+        "Delay delivery until all lesions heal even if the pregnancy exceeds 42 weeks of gestation"
+      ],
+      "ans": 0,
+      "exp": "Neonatal herpes carries high morbidity and mortality; the risk is highest after a primary infection near term. Aciclovir is used from 36 weeks and caesarean is advised when lesions are present at the onset of labour."
+    },
+    {
+      "id": 17,
+      "category": "BGM 2 • Gynaecology W2 • Case 4 (Pelvic organ prolapse)",
+      "q": "A 73-year-old multiparous woman has a dragging sensation and must press a vaginal bulge to defecate. Examination shows a large posterior wall prolapse. What is it called?",
+      "options": [
+        "Cystocele, a bulge of the bladder into the anterior vaginal wall",
+        "Urethrocele, a bulge of the urethra into the lower anterior wall",
+        "Rectocele, a bulge of the rectum into the posterior vaginal wall",
+        "Vault prolapse, a descent of the vaginal apex after hysterectomy",
+        "Complete uterine procidentia, a descent of the uterus outside the vulva"
+      ],
+      "ans": 2,
+      "exp": "Rectocele causes obstructed defecation and the need for digitation. Risk factors: vaginal delivery, ageing and menopause, chronic straining and obesity. Management ranges from pelvic floor exercises and pessaries to surgical repair."
+    },
+    {
+      "id": 18,
+      "category": "BGM 2 • Gynaecology W2 • Case 4 (Pelvic organ prolapse)",
+      "q": "Which structures provide the main ligamentous support that resists descent of the cervix and uterus?",
+      "options": [
+        "The round ligaments, the ovarian ligaments and the broad ligament peritoneum",
+        "The cardinal (transverse cervical) ligaments and the uterosacral ligaments",
+        "The broad ligaments and the infundibulopelvic ligaments of the ovary",
+        "The pubovesical ligaments and the superficial perineal membrane only",
+        "The inguinal ligaments and the sacrotuberous ligaments of the pelvis"
+      ],
+      "ans": 1,
+      "exp": "The uterus is supported by the levator ani (pelvic floor) and the endopelvic fascia condensations: cardinal (Mackenrodt) and uterosacral ligaments. The round and broad ligaments mainly maintain position, not support."
+    },
+    {
+      "id": 19,
+      "category": "BGM 2 • Gynaecology W2 • Case 5 (Vulval swelling)",
+      "q": "A 37-year-old woman has a tense, fluctuant, exquisitely tender 6 cm swelling at the posterior left labium with fever. What is the appropriate treatment?",
+      "options": [
+        "Oral antibiotics alone with no drainage, because the abscess will resolve completely",
+        "Wide local excision of the whole vulva to prevent any future recurrence at all",
+        "Needle aspiration only, repeated weekly until the swelling has disappeared fully",
+        "Topical corticosteroid cream applied daily to the swelling for several weeks",
+        "Incision and drainage with a Word catheter, or marsupialisation, with antibiotics"
+      ],
+      "ans": 4,
+      "exp": "This is a Bartholin gland abscess (posterior labium at 4 or 8 o'clock). Drainage with a Word catheter or marsupialisation reduces recurrence; swab for gonorrhoea and chlamydia, though many are polymicrobial (e.g., E. coli)."
+    },
+    {
+      "id": 20,
+      "category": "BGM 2 • Gynaecology W2 • Case 5 (Gonorrhoea/Chlamydia)",
+      "q": "A cervical swab shows Gram-negative diplococci inside neutrophils. Which statement is correct?",
+      "options": [
+        "Chlamydia trachomatis, treated with a single dose of ceftriaxone given on its own",
+        "Neisseria gonorrhoeae, treated with ceftriaxone plus cover for chlamydia",
+        "Treponema pallidum, treated with a single dose of oral azithromycin given alone",
+        "Trichomonas vaginalis, treated with a single dose of intramuscular ceftriaxone",
+        "Gardnerella vaginalis, treated with a single dose of topical clotrimazole cream"
+      ],
+      "ans": 1,
+      "exp": "Gonorrhoea: Gram-negative intracellular diplococci; co-infection with chlamydia (obligate intracellular, diagnosed by NAAT) is common, so both are covered. Complications: PID, infertility, ectopic pregnancy, neonatal conjunctivitis."
+    },
+    {
+      "id": 21,
+      "category": "BGM 3 • Surgery W1 • Case 1 (Biliary colic & cholecystitis)",
+      "q": "A 40-year-old obese diabetic woman has right upper quadrant pain after meals, fever, a positive Murphy sign and a thickened gallbladder wall with stones. Which mechanism explains the localised tenderness and Murphy sign?",
+      "options": [
+        "Visceral stretch pain from the gallbladder is carried by sympathetic fibres to T8 only",
+        "The inflamed gallbladder irritates the parietal peritoneum, which has somatic supply",
+        "Pain is referred from the diaphragm via the phrenic nerve and is never localised",
+        "Obstruction of the common bile duct causes jaundice and diffuse abdominal pain",
+        "Spasm of the sphincter of Oddi from pancreatitis causes pain radiating to the back"
+      ],
+      "ans": 1,
+      "exp": "Visceral pain is dull and poorly localised (midline); once inflammation reaches the parietal peritoneum the pain becomes sharp and localised. Referred pain to the right shoulder tip occurs via the phrenic nerve."
+    },
+    {
+      "id": 22,
+      "category": "BGM 3 • Surgery W1 • Case 1 (Biliary colic & cholecystitis)",
+      "q": "Which statement describes the mechanism of the antispasmodic drug hyoscine butylbromide used for biliary colic?",
+      "options": [
+        "It blocks histamine H2 receptors, which reduces biliary and gastric secretions",
+        "It inhibits cyclo-oxygenase enzymes, which lowers prostaglandin synthesis in tissues",
+        "It blocks muscarinic receptors, which relaxes biliary and intestinal smooth muscle",
+        "It blocks dopamine receptors in the brainstem, which suppresses nausea and vomiting",
+        "It stimulates mu opioid receptors, which blunts central perception of visceral pain"
+      ],
+      "ans": 2,
+      "exp": "Hyoscine is an anticholinergic (antimuscarinic). NSAIDs (e.g., diclofenac) inhibit COX; antiemetics such as metoclopramide block dopamine receptors; opioids act on mu receptors."
+    },
+    {
+      "id": 23,
+      "category": "BGM 3 • Surgery W1 • Case 2 (Anal fissure)",
+      "q": "A 30-year-old man with constipation has severe pain with defecation, bright-red blood on the stool surface and a sentinel pile with a fissure beneath. Which mechanism perpetuates the fissure?",
+      "options": [
+        "Venous congestion of the haemorrhoidal cushions causes mucosal tearing and bleeding",
+        "Infection of the anal glands creates a fistulous track opening onto the skin",
+        "Sphincter hypertonia reduces posterior midline blood flow, causing ischaemia",
+        "A tumour invading the anal canal wall causes ulceration and painful bleeding",
+        "Rectal prolapse stretches the anal verge and tears the mucosa during straining"
+      ],
+      "ans": 2,
+      "exp": "Hard stool tears the posterior midline anoderm (poor blood supply); spasm of the internal anal sphincter then causes ischaemia and chronic fissure with sentinel pile and hypertrophied papilla."
+    },
+    {
+      "id": 24,
+      "category": "BGM 3 • Surgery W1 • Case 2 (Anal fissure)",
+      "q": "The GP prescribed glyceryl trinitrate ointment. What is its mechanism and a common side effect?",
+      "options": [
+        "A sodium channel blocker that numbs the anoderm; palpitations are a common side effect",
+        "A muscarinic agonist that contracts the internal sphincter; diarrhoea is a common side effect",
+        "An alpha agonist that constricts anal vessels; hypertension is a common side effect",
+        "A stimulant laxative that irritates the colonic wall; cramps are a common side effect",
+        "A nitric oxide donor that relaxes the internal sphincter; headache is a common side effect"
+      ],
+      "ans": 4,
+      "exp": "GTN releases nitric oxide, which relaxes the smooth muscle of the internal sphincter and increases blood flow. Topical diltiazem is an alternative; botulinum toxin or lateral sphincterotomy are used if medical therapy fails."
+    },
+    {
+      "id": 25,
+      "category": "BGM 3 • Surgery W1 • Case 3 (Testicular torsion)",
+      "q": "A 15-year-old boy has sudden left testicular pain, vomiting, a high-riding horizontally lying tender testis and an absent cremasteric reflex. What is the correct management?",
+      "options": [
+        "Doppler ultrasound first, then discharge if some blood flow seems to be present",
+        "Oral antibiotics for presumed epididymitis, then review in the clinic next week",
+        "Scrotal elevation with simple analgesia, then review again after 48 hours",
+        "Urine culture first, then wait for the result before any intervention is planned",
+        "Immediate surgical exploration with detorsion and fixation of both testes"
+      ],
+      "ans": 4,
+      "exp": "Testicular torsion is a surgical emergency; salvage rates fall sharply after about 6 hours. Do not delay for imaging when clinical suspicion is high. The contralateral testis is fixed because the anatomical defect is usually bilateral."
+    },
+    {
+      "id": 26,
+      "category": "BGM 3 • Surgery W1 • Case 3 (Testicular torsion)",
+      "q": "Which anatomical variation predisposes to this condition?",
+      "options": [
+        "A persistent processus vaginalis forming a fluid-filled hydrocele sac",
+        "A dilated pampiniform plexus with reflux of venous blood to the scrotum",
+        "Phimosis with tight scrotal skin restricting testicular mobility inside it",
+        "A short vas deferens tethering the testis to the deep inguinal ring area",
+        "Bell-clapper deformity, with a high attachment of the tunica vaginalis"
+      ],
+      "ans": 4,
+      "exp": "In the bell-clapper deformity the testis lies free within the tunica vaginalis and can rotate on the spermatic cord, compromising the testicular artery and venous drainage."
+    },
+    {
+      "id": 27,
+      "category": "BGM 3 • Surgery W1 • Case 4 (Diverticular disease)",
+      "q": "A 63-year-old woman has profuse rectal bleeding, left iliac fossa tenderness, fever of 38.2 C and WBC 17,000/mm3, with alternating bowel habit. Which feature favours acute diverticulitis over colorectal carcinoma?",
+      "options": [
+        "Progressive weight loss and iron deficiency anaemia developing over many months",
+        "A palpable rectal mass with tenesmus and pencil-thin stools on defecation",
+        "A strong family history of polyposis with multiple adenomas on endoscopy",
+        "Fever, leucocytosis and left iliac fossa tenderness without weight loss",
+        "Painless profuse bleeding with no fever and no abdominal tenderness at all"
+      ],
+      "ans": 3,
+      "exp": "Diverticulitis is a localised inflammatory complication of sigmoid diverticula (low-fibre diet, constipation). Colorectal cancer typically shows weight loss, anaemia and altered bowel habit; colonoscopy is needed after recovery."
+    },
+    {
+      "id": 28,
+      "category": "BGM 3 • Surgery W1 • Case 4 (Colorectal pathology)",
+      "q": "Which statement about colonic polyps is correct?",
+      "options": [
+        "Villous adenomas carry the highest malignant potential among the adenomatous polyps",
+        "Hyperplastic polyps carry the highest malignant potential among colonic polyps",
+        "Tubular adenomas carry a higher malignant potential than villous adenomas",
+        "Inflammatory pseudopolyps carry the highest malignant potential among colonic polyps",
+        "Hamartomatous juvenile polyps carry the highest malignant potential in adults"
+      ],
+      "ans": 0,
+      "exp": "Adenoma-carcinoma sequence: risk rises with size, villous architecture and dysplasia. Hyperplastic polyps are essentially benign; pseudopolyps follow IBD."
+    },
+    {
+      "id": 29,
+      "category": "BGM 3 • Surgery W1 • Case 5 (Femoral hernia)",
+      "q": "A 64-year-old woman has colicky pain, absolute constipation and a firm 3 cm groin lump below and lateral to the pubic tubercle that does not impulse on coughing. Which anatomical statement defines a femoral hernia?",
+      "options": [
+        "It passes through the femoral canal, below the inguinal ligament and medial to the vein",
+        "It passes through the superficial ring, above the inguinal ligament and medial to the tubercle",
+        "It passes through the deep ring, above the inguinal ligament and lateral to epigastric vessels",
+        "It passes through the obturator canal, below the pubic ramus and medial to the adductors",
+        "It passes through Hesselbach's triangle, above the inguinal ligament and medial to the vessels"
+      ],
+      "ans": 0,
+      "exp": "Femoral hernias are commoner in women and lie below and lateral to the pubic tubercle (inguinal hernias lie above and medial). Differential diagnosis: inguinal hernias and intestinal obstruction."
+    },
+    {
+      "id": 30,
+      "category": "BGM 3 • Surgery W1 • Case 5 (Femoral hernia)",
+      "q": "Why does this hernia require urgent surgical repair?",
+      "options": [
+        "The wide femoral ring makes recurrence unlikely, so repair can be fully elective",
+        "The swelling reduces with cough, so a truss is enough as definitive management",
+        "The sac contains only omentum, so observation is the safe long-term approach",
+        "The hernia is always indirect, so reassurance is the appropriate management",
+        "The narrow rigid femoral ring makes strangulation and obstruction likely"
+      ],
+      "ans": 4,
+      "exp": "The femoral ring is bounded by unyielding structures (inguinal and lacunar ligaments), so these hernias often strangulate; Richter's hernia may present as obstruction with a small, tender lump."
+    },
+    {
+      "id": 31,
+      "category": "BGM 4 • Surgery W2 • Case 1 (Renal colic)",
+      "q": "A 35-year-old woman has severe left loin pain radiating to the groin, vomiting and haematuria, with normal urea, creatinine and calcium. Which is the imaging investigation of choice?",
+      "options": [
+        "Non-contrast CT of the kidneys, ureters and bladder to find the stone",
+        "Intravenous urography as the first-line imaging test in the emergency",
+        "A plain abdominal film alone to exclude every type of urinary stone",
+        "Contrast-enhanced abdominal MRI as the first-line imaging for stones",
+        "An isotope renal scan to detect the position of ureteric stones"
+      ],
+      "ans": 0,
+      "exp": "Non-contrast CT KUB has the highest sensitivity and specificity for urolithiasis (including radiolucent uric acid stones missed by plain films). Treatment: analgesia (NSAIDs), fluids, tamsulosin, ESWL, ureteroscopy, PCNL."
+    },
+    {
+      "id": 32,
+      "category": "BGM 4 • Surgery W2 • Case 1 (Renal colic)",
+      "q": "Where do ureteric stones most commonly become impacted?",
+      "options": [
+        "At the pelviureteric junction, pelvic brim and vesicoureteric junction",
+        "At the renal hilum, the mid-ureter and the bladder neck outlet region",
+        "At the calyces, the mid-ureter and the external urethral meatus opening",
+        "At the renal cortex, the ureteric orifice and the dome of the bladder",
+        "At the pelvic brim, the bladder neck and the prostatic part of the urethra"
+      ],
+      "ans": 0,
+      "exp": "The three sites of ureteric narrowing are the PUJ, the crossing of the iliac vessels at the pelvic brim, and the VUJ. Calcium oxalate stones are the commonest type."
+    },
+    {
+      "id": 33,
+      "category": "BGM 4 • Surgery W2 • Case 2 (Pyelonephritis & UTI)",
+      "q": "A 35-year-old woman with recurrent untreated UTIs now has fever, rigors, right flank tenderness and WBC 18.8. Which organism and route most likely explain her infection?",
+      "options": [
+        "Staphylococcus aureus spreading to the kidney through bloodstream seeding",
+        "Mycobacterium tuberculosis spreading down from a primary pulmonary focus",
+        "Candida albicans spreading upward after long-term corticosteroid therapy",
+        "Escherichia coli ascending via the short female urethra to the kidney",
+        "Schistosoma haematobium spreading from the bladder after freshwater exposure"
+      ],
+      "ans": 3,
+      "exp": "E. coli causes most UTIs; the short female urethra, sexual activity, stones, diabetes and obstruction are predisposing factors. Pyelonephritis follows ascent from the bladder to the renal pelvis."
+    },
+    {
+      "id": 34,
+      "category": "BGM 4 • Surgery W2 • Case 2 (Pyelonephritis & UTI)",
+      "q": "How should urine be collected and used in this patient?",
+      "options": [
+        "Treat empirically each time, because culture is unnecessary in recurrent infections",
+        "A midstream clean-catch sample taken before antibiotics, for culture testing",
+        "The first part of the stream, so that urethral organisms are detected best",
+        "Urine from a bag placed in the toilet bowl, for easier sample handling",
+        "A sample sent after finishing antibiotics, to confirm the cure of the infection"
+      ],
+      "ans": 1,
+      "exp": "Culture and sensitivity guide therapy and reduce resistance; a midstream clean-catch sample minimises contamination. Repeated unguided antibiotics, as here, risk resistance and complications such as pyelonephritis."
+    },
+    {
+      "id": 35,
+      "category": "BGM 4 • Surgery W2 • Case 3 (Varicocele & hydrocele)",
+      "q": "A 33-year-old infertile man has oligospermia and a 'bag of worms' feel above the left testis. Which anatomical fact explains why this condition is more frequent on the left?",
+      "options": [
+        "The left testicular vein drains directly into the inferior vena cava",
+        "The left testicular artery compresses the left ureter at the pelvic brim",
+        "The left testicular vein drains into the left renal vein at a right angle",
+        "The right testicular vein drains into the right renal vein through valves",
+        "The left vas deferens crosses over the left testicular artery in the cord"
+      ],
+      "ans": 2,
+      "exp": "The longer left vein joins the renal vein at a right angle, with incompetent valves, so venous pressure is higher. Raised scrotal temperature impairs spermatogenesis; treatment is varicocelectomy or embolisation."
+    },
+    {
+      "id": 36,
+      "category": "BGM 4 • Surgery W2 • Case 3 (Varicocele & hydrocele)",
+      "q": "His right scrotum is swollen, tense and non-tender, and the testis is not palpable. Which bedside test best separates a hydrocele from a solid testicular tumour?",
+      "options": [
+        "Cremasteric reflex testing, absent in hydrocele and present in a testicular tumour",
+        "Valsalva manoeuvre testing, positive in hydrocele and negative in a tumour mass",
+        "Transillumination, positive in hydrocele and negative in a solid tumour",
+        "Prehn sign testing, positive in hydrocele and negative in a testicular tumour",
+        "Cough impulse testing, positive in tumour and negative in a hydrocele swelling"
+      ],
+      "ans": 2,
+      "exp": "A hydrocele is a collection of fluid in the tunica vaginalis and transilluminates; testicular tumours do not and need ultrasound, tumour markers (AFP, hCG, LDH) and orchidectomy. Testicular biopsy in infertility assesses spermatogenesis."
+    },
+    {
+      "id": 37,
+      "category": "BGM 4 • Surgery W2 • Case 4 (BPH)",
+      "q": "A 65-year-old man has frequency, nocturia, hesitancy and dribbling. Rectal examination shows a smooth enlarged prostate. Which finding favours benign hyperplasia over prostate carcinoma?",
+      "options": [
+        "A hard irregular fixed nodule with loss of the median sulcus on examination",
+        "Bone pain with weight loss and a markedly raised PSA above 100 ng/mL",
+        "A craggy asymmetric gland with induration into the seminal vesicles area",
+        "A normal-sized gland with a single hard nodule in the posterior lobe only",
+        "Smooth symmetrical enlargement with a median sulcus still preserved"
+      ],
+      "ans": 4,
+      "exp": "BPH arises in the transition (periurethral) zone with stromal and glandular nodular hyperplasia; carcinoma typically arises in the peripheral zone and feels hard and irregular. A PSA of 6.5 is mildly raised and not specific."
+    },
+    {
+      "id": 38,
+      "category": "BGM 4 • Surgery W2 • Case 4 (BPH)",
+      "q": "His maximal flow rate is 13 mL/s and the post-void residual volume is 90 mL. How are these urodynamic results interpreted?",
+      "options": [
+        "A raised Qmax above 25 mL/s with zero residual volume suggests outflow obstruction",
+        "A normal Qmax with a high residual volume suggests an overactive detrusor muscle",
+        "A reduced Qmax with zero residual volume suggests a bladder carcinoma mass lesion",
+        "A raised Qmax with a high residual volume suggests a complete urethral stricture",
+        "A reduced Qmax below 15 mL/s with raised residual suggests outflow obstruction"
+      ],
+      "ans": 4,
+      "exp": "In obstruction, the flow curve is low and flattened and residual urine increases; the IPSS of 21 indicates severe symptoms. Overflow incontinence and bedwetting can result from chronic retention."
+    },
+    {
+      "id": 39,
+      "category": "BGM 4 • Surgery W2 • Case 5 (Incontinence & bladder cancer)",
+      "q": "A 50-year-old obese multiparous woman leaks urine when she coughs, sneezes or lifts, without urgency, and urinalysis is normal. What type of incontinence is this?",
+      "options": [
+        "Stress incontinence from weakness of the pelvic floor and urethral sphincter support",
+        "Urge incontinence from overactivity of the detrusor muscle during bladder filling",
+        "Overflow incontinence from chronic retention caused by bladder outflow obstruction",
+        "Functional incontinence from impaired mobility or cognition despite a normal bladder",
+        "Total incontinence from a fistula between the bladder and the vagina or uterus"
+      ],
+      "ans": 0,
+      "exp": "Stress incontinence occurs when intra-abdominal pressure exceeds urethral closure pressure; risk factors: vaginal delivery, obesity, age and menopause. Urge incontinence is associated with urgency, and overflow with dribbling."
+    },
+    {
+      "id": 40,
+      "category": "BGM 4 • Surgery W2 • Case 5 (Incontinence & bladder cancer)",
+      "q": "A 68-year-old smoker has painless macroscopic haematuria and a papillary bladder tumour. Which statement is correct?",
+      "options": [
+        "Squamous cell carcinoma is commonest, linked to smoking and aromatic amines exposure",
+        "Adenocarcinoma is commonest, linked to smoking and aromatic amines exposure too",
+        "Small cell carcinoma is commonest, linked to smoking and aromatic amines exposure",
+        "Urothelial carcinoma is commonest, linked to smoking and aromatic amines exposure",
+        "Bladder sarcoma is commonest, linked to smoking and aromatic amines exposure too"
+      ],
+      "ans": 3,
+      "exp": "Urothelial carcinoma accounts for most bladder cancers; squamous cell carcinoma is associated with chronic irritation (e.g., schistosomiasis, stones). Staging by depth of invasion (muscle invasion) is the key prognostic factor; cystoscopy with biopsy is diagnostic."
+    }
+  ]
+}
